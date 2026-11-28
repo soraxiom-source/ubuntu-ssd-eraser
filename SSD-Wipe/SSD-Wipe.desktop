@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SSD消去と検証
+Comment=対象確認後にSSD全体を0書き込みして検証します
+Exec=gnome-terminal -- bash -c "bash ~/SSD-Wipe/start.sh"
+Icon=drive-harddisk
+Terminal=false
+Categories=Utility;
